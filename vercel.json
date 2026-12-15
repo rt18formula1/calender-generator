@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "calendar-generator-six\\.vercel\\.app"
+        }
+      ],
+      "destination": "https://calendar.meteora-cs.com/",
+      "statusCode": 301
+    },
+    {
       "source": "/:path*",
       "has": [
         {
