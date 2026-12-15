@@ -206,8 +206,9 @@ export default function Home() {
         </div>
       </main>
 
-      <footer className="max-w-6xl mx-auto px-8 py-10 text-[11px] tracking-[0.2em] uppercase text-neutral-400">
-        {t('title')}
+      <footer className="max-w-6xl mx-auto px-8 py-10 text-[11px] tracking-[0.2em] uppercase text-neutral-400 flex flex-wrap gap-x-6 gap-y-2">
+        <span>{t('title')}</span>
+        <a href="mailto:support@meteora-cs.com" className="normal-case tracking-normal hover:text-neutral-900 transition-colors">support@meteora-cs.com</a>
       </footer>
     </div>
   );
