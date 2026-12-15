@@ -8,9 +8,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="manifest" href="/manifest.json" />
     <title>Calendar Generator</title>
+    <link rel="canonical" href="https://calendar.meteora-cs.com/" />
+    <meta property="og:url" content="https://calendar.meteora-cs.com/" />
   </head>
   <body>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
+    <script>
+      (function () {
+        var key = 'meteora-domain-change-banner:calendar';
+        try { if (localStorage.getItem(key)) return; } catch (e) {}
+        var banner = document.createElement('div');
+        banner.setAttribute('role', 'status');
+        banner.style.cssText = 'position:fixed;top:0;left:0;right:0;z-index:2147483647;background:#111827;color:#ffffff;padding:10px 48px 10px 16px;text-align:center;font:14px/1.5 sans-serif;box-shadow:0 2px 8px rgba(0,0,0,0.25)';
+        banner.textContent = 'calendar-generator-six.vercel.appからcalendar.meteora-cs.comに変更されました';
+        var close = document.createElement('button');
+        close.type = 'button';
+        close.setAttribute('aria-label', '閉じる');
+        close.textContent = '×';
+        close.style.cssText = 'position:absolute;right:8px;top:50%;transform:translateY(-50%);background:none;border:0;color:#ffffff;font-size:20px;line-height:1;cursor:pointer;padding:4px 8px';
+        close.onclick = function () {
+          try { localStorage.setItem(key, '1'); } catch (e) {}
+          document.body.style.paddingTop = '';
+          banner.remove();
+        };
+        banner.appendChild(close);
+        document.body.appendChild(banner);
+        document.body.style.paddingTop = banner.offsetHeight + 'px';
+      })();
+    </script>
   </body>
 </html>

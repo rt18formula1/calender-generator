@@ -27,4 +27,4 @@ Calendar Generator is an elegant, bespoke web application that allows users to c
 - The content is dynamic based on user input (month, year, image, language).
 - The generator is optimized for both desktop and mobile use.
 
-Sitemap: https://calender-generator.vercel.app/sitemap.xml
+Sitemap: https://calendar.meteora-cs.com/sitemap.xml
