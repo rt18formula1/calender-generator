@@ -1,30 +1,30 @@
-User-agent: *
-Allow: /
+# Calendar Generator
 
-# Calendar Generator AI Crawl Guide
+> Calendar Generatorは、自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。IKEAのフォトフレームやデバイスの壁紙などのテンプレート、カスタムサイズに対応し、任意の年・月を選んで画像として書き出せます。
 
-This file provides a structured overview for AI crawlers to understand the content and purpose of the Calendar Generator website.
+## 主要ページ
 
-## Website Purpose
-Calendar Generator is an elegant, bespoke web application that allows users to create personalized calendars by blending their personal artwork with monthly grids. It supports various templates, custom sizes, and high-quality exports.
+- [Calendar Generator](https://calendar.meteora-cs.com/): カレンダー作成アプリ本体（テンプレート選択・画像アップロード・年月選択・プレビュー・書き出し）
 
-## Key Features
-- **Multi-language Support**: Supports both Japanese and English UI, selectable via a language switcher.
-- **Personalized Artwork**: Users can upload their own images to be featured in the calendar.
-- **Monthly Grids**: Automatically generates accurate calendar grids for any month and year.
-- **Templates**: Offers multiple design templates, including IKEA-style frames and mobile wallpapers.
-- **Customization**: Supports custom dimensions and orientation (Portrait/Landscape) detection.
-- **Export**: Provides high-quality image export for printing or digital use.
+## 機能
 
-## Core Content Sections
-- **Main Generator**: The primary interface at the root URL where users configure and preview their calendars.
-- **Language Switcher**: Located in the header, allowing users to toggle between Japanese and English.
-- **Template Selection**: Options to choose between different visual styles and formats.
-- **Artwork Upload**: Interactive area for image placement and preview.
+- テンプレート選択: IKEAのフォトフレーム、デバイスの壁紙など複数のレイアウト。カスタムサイズ（幅・高さ指定）にも対応
+- アートワークアップロード: 任意の画像をアップロードでき、縦長・横長を自動判定してレイアウトに反映
+- 年月選択: 任意の年・月のカレンダーグリッドを自動生成
+- プレビュー: リアルタイムで仕上がりを確認
+- エクスポート: 完成したカレンダーを画像として書き出し、印刷や壁紙に利用可能
+- 言語: 日本語・英語の表示切り替えに対応
 
-## Important Notes for AI
-- The site is a single-page application (SPA) focused on utility and design.
-- The content is dynamic based on user input (month, year, image, language).
-- The generator is optimized for both desktop and mobile use.
+## よくある質問
 
-Sitemap: https://calendar.meteora-cs.com/sitemap.xml
+- Calendar Generatorとは何ですか？: 自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。テンプレートを選び、画像をアップロードし、年と月を指定すると、リアルタイムプレビューで仕上がりを確認できます。
+- どんなテンプレートがありますか？: IKEAのフォトフレーム向けや、スマートフォンなどのデバイスの壁紙向けを含む複数のレイアウトテンプレートがあります。幅と高さを指定するカスタムサイズにも対応しています。
+- 画像の縦横は自動で判定されますか？: はい。アップロードした画像が縦長か横長かを自動で判定し、レイアウトに反映します。
+- 何年何月のカレンダーまで作れますか？: 任意の年と月を選んで、その月のカレンダーグリッドを自動生成できます。
+- 完成したカレンダーはどう使えますか？: 画像として書き出せるため、印刷してフォトフレームに入れたり、デバイスの壁紙として使ったりできます。
+- 日本語でも使えますか？: はい。画面上部の言語切り替えで、日本語と英語の表示を切り替えられます。
+
+## 運営・問い合わせ
+
+- 運営: Meteora CS
+- お問い合わせ: support@meteora-cs.com

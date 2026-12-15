@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192x192.png" />
@@ -7,12 +7,158 @@
     <link rel="apple-touch-icon" sizes="192x192" href="/favicon-192x192.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="manifest" href="/manifest.json" />
-    <title>Calendar Generator</title>
+    <title>Calendar Generator｜写真で作るオリジナルカレンダー</title>
+    <meta name="description" content="Calendar Generatorは、自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。IKEAのフォトフレームやデバイスの壁紙などのテンプレート、カスタムサイズに対応し、任意の年・月を選んで画像として書き出せます。" />
+    <meta name="keywords" content="カレンダー作成,オリジナルカレンダー,写真カレンダー,カレンダージェネレーター,壁紙カレンダー,フォトフレーム" />
+    <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://calendar.meteora-cs.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Calendar Generator" />
+    <meta property="og:title" content="Calendar Generator｜写真で作るオリジナルカレンダー" />
+    <meta property="og:description" content="Calendar Generatorは、自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。IKEAのフォトフレームやデバイスの壁紙などのテンプレート、カスタムサイズに対応し、任意の年・月を選んで画像として書き出せます。" />
     <meta property="og:url" content="https://calendar.meteora-cs.com/" />
+    <meta property="og:locale" content="ja_JP" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Calendar Generator｜写真で作るオリジナルカレンダー" />
+    <meta name="twitter:description" content="Calendar Generatorは、自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。IKEAのフォトフレームやデバイスの壁紙などのテンプレート、カスタムサイズに対応し、任意の年・月を選んで画像として書き出せます。" />
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://calendar.meteora-cs.com/#organization",
+      "name": "Meteora CS",
+      "url": "https://meteora-cs.com/",
+      "email": "support@meteora-cs.com"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://calendar.meteora-cs.com/#website",
+      "name": "Calendar Generator",
+      "url": "https://calendar.meteora-cs.com/",
+      "inLanguage": "ja",
+      "description": "Calendar Generatorは、自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。IKEAのフォトフレームやデバイスの壁紙などのテンプレート、カスタムサイズに対応し、任意の年・月を選んで画像として書き出せます。",
+      "publisher": {
+        "@id": "https://calendar.meteora-cs.com/#organization"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://calendar.meteora-cs.com/#app",
+      "name": "Calendar Generator",
+      "url": "https://calendar.meteora-cs.com/",
+      "inLanguage": "ja",
+      "description": "Calendar Generatorは、自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。IKEAのフォトフレームやデバイスの壁紙などのテンプレート、カスタムサイズに対応し、任意の年・月を選んで画像として書き出せます。",
+      "publisher": {
+        "@id": "https://calendar.meteora-cs.com/#organization"
+      },
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Web",
+      "featureList": [
+        "IKEAフォトフレーム・デバイス壁紙などのテンプレート",
+        "カスタムサイズ指定",
+        "画像アップロードと縦横の自動判定",
+        "任意の年・月のカレンダー生成",
+        "リアルタイムプレビュー",
+        "画像書き出し",
+        "日本語・英語の表示切り替え"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://calendar.meteora-cs.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Calendar Generatorとは何ですか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。テンプレートを選び、画像をアップロードし、年と月を指定すると、リアルタイムプレビューで仕上がりを確認できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "どんなテンプレートがありますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IKEAのフォトフレーム向けや、スマートフォンなどのデバイスの壁紙向けを含む複数のレイアウトテンプレートがあります。幅と高さを指定するカスタムサイズにも対応しています。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "画像の縦横は自動で判定されますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。アップロードした画像が縦長か横長かを自動で判定し、レイアウトに反映します。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "何年何月のカレンダーまで作れますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "任意の年と月を選んで、その月のカレンダーグリッドを自動生成できます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "完成したカレンダーはどう使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "画像として書き出せるため、印刷してフォトフレームに入れたり、デバイスの壁紙として使ったりできます。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "日本語でも使えますか？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "はい。画面上部の言語切り替えで、日本語と英語の表示を切り替えられます。"
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <section aria-label="Calendar Generatorについて" style="background:#fafaf7;color:#262626;font-family:sans-serif;line-height:1.8;font-size:15px">
+      <div style="max-width:760px;margin:0 auto;padding:40px 20px 8px">
+        <h2 style="font-size:20px;margin:0 0 12px;color:#111827">Calendar Generatorとは</h2>
+        <p style="margin:0 0 24px">Calendar Generatorは、自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。IKEAのフォトフレームやデバイスの壁紙などのテンプレート、カスタムサイズに対応し、任意の年・月を選んで画像として書き出せます。</p>
+        <h2 style="font-size:20px;margin:0 0 8px;color:#111827">よくある質問</h2>
+        <details style="border-top:1px solid #e5e5e0;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">Calendar Generatorとは何ですか？</summary>
+          <p style="margin:8px 0 0;color:#525252">自分の写真やアートワークと月間カレンダーを組み合わせて、オリジナルのカレンダーを作れるWebアプリです。テンプレートを選び、画像をアップロードし、年と月を指定すると、リアルタイムプレビューで仕上がりを確認できます。</p>
+        </details>
+        <details style="border-top:1px solid #e5e5e0;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">どんなテンプレートがありますか？</summary>
+          <p style="margin:8px 0 0;color:#525252">IKEAのフォトフレーム向けや、スマートフォンなどのデバイスの壁紙向けを含む複数のレイアウトテンプレートがあります。幅と高さを指定するカスタムサイズにも対応しています。</p>
+        </details>
+        <details style="border-top:1px solid #e5e5e0;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">画像の縦横は自動で判定されますか？</summary>
+          <p style="margin:8px 0 0;color:#525252">はい。アップロードした画像が縦長か横長かを自動で判定し、レイアウトに反映します。</p>
+        </details>
+        <details style="border-top:1px solid #e5e5e0;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">何年何月のカレンダーまで作れますか？</summary>
+          <p style="margin:8px 0 0;color:#525252">任意の年と月を選んで、その月のカレンダーグリッドを自動生成できます。</p>
+        </details>
+        <details style="border-top:1px solid #e5e5e0;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">完成したカレンダーはどう使えますか？</summary>
+          <p style="margin:8px 0 0;color:#525252">画像として書き出せるため、印刷してフォトフレームに入れたり、デバイスの壁紙として使ったりできます。</p>
+        </details>
+        <details style="border-top:1px solid #e5e5e0;padding:12px 0">
+          <summary style="cursor:pointer;font-weight:700">日本語でも使えますか？</summary>
+          <p style="margin:8px 0 0;color:#525252">はい。画面上部の言語切り替えで、日本語と英語の表示を切り替えられます。</p>
+        </details>
+      </div>
+      <footer style="padding:24px 20px 40px;text-align:center;font-size:14px;color:#525252">
+        お問い合わせ：<a href="mailto:support@meteora-cs.com" style="color:#111827;font-weight:700">support@meteora-cs.com</a>
+      </footer>
+    </section>
     <script type="module" src="/src/main.jsx"></script>
     <script>
       (function () {
